@@ -29,16 +29,11 @@ An intelligent agent that automatically researches the latest AI news for NASDAQ
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/ai-news-podcast-generator.git
-cd ai-news-podcast-generator
+git clone https://github.com/divyanshu83/POD_AI.git
+cd POD_AI
 ```
 
-2. **Install dependencies:**
-```bash
-pip install -r requirements.txt
-```
-
-3. **Set up environment variables:**
+2. **Set up environment variables:**
 ```bash
 cp pod/.env.example pod/.env
 ```
